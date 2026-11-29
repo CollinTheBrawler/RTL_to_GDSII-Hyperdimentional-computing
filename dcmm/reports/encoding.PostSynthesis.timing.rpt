@@ -1,0 +1,259 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -input_pins
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : full_chip_encoding
+Version: U-2022.12-SP5
+Date   : Thu Dec  4 21:38:16 2025
+****************************************
+
+Operating Conditions: tt0p8v25c   Library: N16ADFP_StdCelltt0p8v25c_ccs
+Wire Load Model Mode: segmented
+
+  Startpoint: encoding_inst/state_regx0x
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: encoding_inst/clk_gate_posCounter_regx0x/latch
+            (gating element for clock CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SNPS_CLOCK_GATE_HIGH_encoding_0 ZeroWireload N16ADFP_StdCelltt0p8v25c_ccs
+  encoding           ZeroWireload          N16ADFP_StdCelltt0p8v25c_ccs
+  SNPS_CLOCK_GATE_HIGH_encoding_4 ZeroWireload N16ADFP_StdCelltt0p8v25c_ccs
+
+  Point                                                                  Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                                                  0.00       0.00
+  clock network delay (ideal)                                                                            0.20       0.20
+  encoding_inst/state_regx0x/CP (SDFQD2BWP16P90)                                               0.00      0.00       0.20 r
+  encoding_inst/state_regx0x/Q (SDFQD2BWP16P90)                                                0.01      0.03       0.23 r
+  encoding_inst/state[0] (net)                                             4         0.00                0.00       0.23 r
+  encoding_inst/U3183/A1 (AOI21D1BWP20P90)                                                     0.01      0.00       0.23 r
+  encoding_inst/U3183/ZN (AOI21D1BWP20P90)                                                     0.02      0.01       0.25 f
+  encoding_inst/n2868 (net)                                                2         0.00                0.00       0.25 f
+  encoding_inst/U3184/I (INVD1BWP20P90)                                                        0.02      0.00       0.25 f
+  encoding_inst/U3184/ZN (INVD1BWP20P90)                                                       0.01      0.01       0.26 r
+  encoding_inst/n2542 (net)                                                2         0.00                0.00       0.26 r
+  encoding_inst/U3001/A2 (ND2D1BWP20P90)                                                       0.01      0.00       0.26 r
+  encoding_inst/U3001/ZN (ND2D1BWP20P90)                                                       0.25      0.15       0.41 f
+  encoding_inst/n3197 (net)                                               51         0.05                0.00       0.41 f
+  encoding_inst/U3518/B (AOI211D1BWP20P90)                                                     0.25      0.00       0.41 f
+  encoding_inst/U3518/ZN (AOI211D1BWP20P90)                                                    0.05      0.05       0.45 r
+  encoding_inst/n2686 (net)                                                1         0.00                0.00       0.45 r
+  encoding_inst/U3519/A1 (IND2D1BWP20P90)                                                      0.05      0.00       0.45 r
+  encoding_inst/U3519/ZN (IND2D1BWP20P90)                                                      0.02      0.02       0.47 r
+  encoding_inst/n2405 (net)                                                1         0.00                0.00       0.47 r
+  encoding_inst/clk_gate_posCounter_regx0x/EN (SNPS_CLOCK_GATE_HIGH_encoding_4)                          0.00       0.47 r
+  encoding_inst/clk_gate_posCounter_regx0x/EN (net)                                  0.00                0.00       0.47 r
+  encoding_inst/clk_gate_posCounter_regx0x/latch/E (CKLNQD1BWP20P90)                           0.02      0.00       0.47 r
+  data arrival time                                                                                                 0.47
+
+  clock CLK (rise edge)                                                                                  1.25       1.25
+  clock network delay (ideal)                                                                            0.20       1.45
+  clock uncertainty                                                                                     -0.05       1.40
+  encoding_inst/clk_gate_posCounter_regx0x/latch/CP (CKLNQD1BWP20P90)                                    0.00       1.40 r
+  clock gating setup time                                                                               -0.03       1.37
+  data required time                                                                                                1.37
+  -------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                1.37
+  data arrival time                                                                                                -0.47
+  -------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                       0.90
+
+
+  Startpoint: rst (input port clocked by CLK)
+  Endpoint: encoding_inst/letter_1_regx0x
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: inputs
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SNPS_CLOCK_GATE_HIGH_encoding_1 ZeroWireload N16ADFP_StdCelltt0p8v25c_ccs
+  full_chip_encoding ZeroWireload          N16ADFP_StdCelltt0p8v25c_ccs
+  encoding           ZeroWireload          N16ADFP_StdCelltt0p8v25c_ccs
+
+  Point                                     Fanout       Cap     Trans      Incr       Path
+  --------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                     0.00       0.00
+  clock network delay (ideal)                                               0.20       0.20
+  input external delay                                                      0.12       0.32 r
+  rst (in)                                                        0.09      0.05       0.38 r
+  rst (net)                                  58         0.05                0.00       0.38 r
+  encoding_inst/rst (encoding)                                              0.00       0.38 r
+  encoding_inst/rst (net)                               0.05                0.00       0.38 r
+  encoding_inst/U4867/A2 (CKND2D1BWP20P90)                        0.09      0.00       0.38 r
+  encoding_inst/U4867/ZN (CKND2D1BWP20P90)                        0.28      0.20       0.58 f
+  encoding_inst/n3203 (net)                  74         0.07                0.00       0.58 f
+  encoding_inst/U4869/I (CKND1BWP20P90)                           0.28      0.00       0.58 f
+  encoding_inst/U4869/ZN (CKND1BWP20P90)                          0.24      0.22       0.80 r
+  encoding_inst/n3708 (net)                  65         0.06                0.00       0.80 r
+  encoding_inst/U4871/I (BUFFD1BWP20P90)                          0.24      0.00       0.80 r
+  encoding_inst/U4871/Z (BUFFD1BWP20P90)                          0.23      0.16       0.96 r
+  encoding_inst/n3707 (net)                  64         0.07                0.00       0.96 r
+  encoding_inst/U2999/I (BUFFD1BWP16P90)                          0.23      0.00       0.96 r
+  encoding_inst/U2999/Z (BUFFD1BWP16P90)                          0.12      0.10       1.06 r
+  encoding_inst/n3706 (net)                  37         0.04                0.00       1.06 r
+  encoding_inst/U4320/A2 (AN2D1BWP20P90)                          0.12      0.00       1.06 r
+  encoding_inst/U4320/Z (AN2D1BWP20P90)                           0.01      0.03       1.08 r
+  encoding_inst/N865 (net)                    1         0.00                0.00       1.08 r
+  encoding_inst/letter_1_regx0x/D (SDFQD1BWP20P90)                0.01      0.00       1.08 r
+  data arrival time                                                                    1.08
+
+  clock CLK (rise edge)                                                     1.25       1.25
+  clock network delay (ideal)                                               0.20       1.45
+  clock uncertainty                                                        -0.05       1.40
+  encoding_inst/letter_1_regx0x/CP (SDFQD1BWP20P90)                         0.00       1.40 r
+  library setup time                                                       -0.03       1.37
+  data required time                                                                   1.37
+  --------------------------------------------------------------------------------------------
+  data required time                                                                   1.37
+  data arrival time                                                                   -1.08
+  --------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.28
+
+
+  Startpoint: encoding_inst/textVector_regx49x
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: test_so (output port clocked by CLK)
+  Path Group: output
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SNPS_CLOCK_GATE_HIGH_encoding_2 ZeroWireload N16ADFP_StdCelltt0p8v25c_ccs
+  encoding           ZeroWireload          N16ADFP_StdCelltt0p8v25c_ccs
+  full_chip_encoding ZeroWireload          N16ADFP_StdCelltt0p8v25c_ccs
+
+  Point                                         Fanout       Cap     Trans      Incr       Path
+  ------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                         0.00       0.00
+  clock network delay (ideal)                                                   0.20       0.20
+  encoding_inst/textVector_regx49x/CP (SDFQD1BWP20P90)                0.00      0.00       0.20 r
+  encoding_inst/textVector_regx49x/Q (SDFQD1BWP20P90)                 0.02      0.06       0.26 f
+  encoding_inst/textVector[49] (net)              2         0.01                0.00       0.26 f
+  encoding_inst/U2997/I (BUFFD1BWP20P90)                              0.02      0.00       0.26 f
+  encoding_inst/U2997/Z (BUFFD1BWP20P90)                              0.02      0.02       0.28 f
+  encoding_inst/test_so (net)                     1         0.00                0.00       0.28 f
+  encoding_inst/test_so (encoding)                                              0.00       0.28 f
+  test_so (net)                                             0.00                0.00       0.28 f
+  test_so (out)                                                       0.02      0.00       0.28 f
+  data arrival time                                                                        0.28
+
+  clock CLK (rise edge)                                                         1.25       1.25
+  clock network delay (ideal)                                                   0.20       1.45
+  clock uncertainty                                                            -0.05       1.40
+  output external delay                                                        -0.12       1.28
+  data required time                                                                       1.28
+  ------------------------------------------------------------------------------------------------
+  data required time                                                                       1.28
+  data arrival time                                                                       -0.28
+  ------------------------------------------------------------------------------------------------
+  slack (MET)                                                                              1.00
+
+
+  Startpoint: encoding_inst/counter_regx3x
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: encoding_inst/counter_regx31x
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: reg2reg
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  SNPS_CLOCK_GATE_HIGH_encoding_54 ZeroWireload N16ADFP_StdCelltt0p8v25c_ccs
+  encoding           ZeroWireload          N16ADFP_StdCelltt0p8v25c_ccs
+
+  Point                                     Fanout       Cap     Trans      Incr       Path
+  --------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                     0.00       0.00
+  clock network delay (ideal)                                               0.20       0.20
+  encoding_inst/counter_regx3x/CP (SDFQD1BWP20P90)                0.00      0.00       0.20 r
+  encoding_inst/counter_regx3x/Q (SDFQD1BWP20P90)                 0.27      0.19       0.39 r
+  encoding_inst/counter[3] (net)             51         0.08                0.00       0.39 r
+  encoding_inst/U3177/I (INVD1BWP20P90)                           0.27      0.00       0.39 r
+  encoding_inst/U3177/ZN (INVD1BWP20P90)                          0.05      0.05       0.44 f
+  encoding_inst/n3210 (net)                   4         0.00                0.00       0.44 f
+  encoding_inst/U3145/A1 (NR2D1BWP20P90)                          0.05      0.00       0.44 f
+  encoding_inst/U3145/ZN (NR2D1BWP20P90)                          0.03      0.03       0.47 r
+  encoding_inst/n2945 (net)                   3         0.00                0.00       0.47 r
+  encoding_inst/U3137/A2 (ND2D1BWP20P90)                          0.03      0.00       0.47 r
+  encoding_inst/U3137/ZN (ND2D1BWP20P90)                          0.02      0.02       0.49 f
+  encoding_inst/n2944 (net)                   3         0.00                0.00       0.49 f
+  encoding_inst/U3133/A2 (NR2D1BWP20P90)                          0.02      0.00       0.49 f
+  encoding_inst/U3133/ZN (NR2D1BWP20P90)                          0.02      0.02       0.50 r
+  encoding_inst/n2872 (net)                   2         0.00                0.00       0.50 r
+  encoding_inst/U3132/I (INVD1BWP20P90)                           0.02      0.00       0.50 r
+  encoding_inst/U3132/ZN (INVD1BWP20P90)                          0.01      0.01       0.52 f
+  encoding_inst/n2867 (net)                   2         0.00                0.00       0.52 f
+  encoding_inst/U3099/A2 (NR2D1BWP20P90)                          0.01      0.00       0.52 f
+  encoding_inst/U3099/ZN (NR2D1BWP20P90)                          0.06      0.02       0.53 r
+  encoding_inst/n2982 (net)                   3         0.00                0.00       0.53 r
+  encoding_inst/U3091/A2 (ND2D1BWP20P90)                          0.06      0.00       0.53 r
+  encoding_inst/U3091/ZN (ND2D1BWP20P90)                          0.02      0.03       0.56 f
+  encoding_inst/n2981 (net)                   3         0.00                0.00       0.56 f
+  encoding_inst/U3089/A2 (NR2D1BWP20P90)                          0.02      0.00       0.56 f
+  encoding_inst/U3089/ZN (NR2D1BWP20P90)                          0.02      0.02       0.58 r
+  encoding_inst/n3199 (net)                   3         0.00                0.00       0.58 r
+  encoding_inst/U3087/A2 (ND2D1BWP20P90)                          0.02      0.00       0.58 r
+  encoding_inst/U3087/ZN (ND2D1BWP20P90)                          0.03      0.03       0.61 f
+  encoding_inst/n3205 (net)                   6         0.01                0.00       0.61 f
+  encoding_inst/U3086/A3 (OR3D1BWP20P90)                          0.03      0.00       0.61 f
+  encoding_inst/U3086/Z (OR3D1BWP20P90)                           0.01      0.03       0.63 f
+  encoding_inst/n2876 (net)                   2         0.00                0.00       0.63 f
+  encoding_inst/U3082/A2 (NR2D1BWP20P90)                          0.01      0.00       0.63 f
+  encoding_inst/U3082/ZN (NR2D1BWP20P90)                          0.02      0.02       0.65 r
+  encoding_inst/n3202 (net)                   3         0.00                0.00       0.65 r
+  encoding_inst/U3080/A2 (ND2D1BWP20P90)                          0.02      0.00       0.65 r
+  encoding_inst/U3080/ZN (ND2D1BWP20P90)                          0.03      0.02       0.68 f
+  encoding_inst/n3200 (net)                   5         0.00                0.00       0.68 f
+  encoding_inst/U3077/A2 (OR4D1BWP20P90)                          0.03      0.00       0.68 f
+  encoding_inst/U3077/Z (OR4D1BWP20P90)                           0.01      0.04       0.71 f
+  encoding_inst/n2992 (net)                   2         0.00                0.00       0.71 f
+  encoding_inst/U3075/A2 (NR2D1BWP20P90)                          0.01      0.00       0.71 f
+  encoding_inst/U3075/ZN (NR2D1BWP20P90)                          0.02      0.02       0.73 r
+  encoding_inst/n2998 (net)                   3         0.00                0.00       0.73 r
+  encoding_inst/U3074/A2 (ND2D1BWP20P90)                          0.02      0.00       0.73 r
+  encoding_inst/U3074/ZN (ND2D1BWP20P90)                          0.02      0.02       0.75 f
+  encoding_inst/n3174 (net)                   3         0.00                0.00       0.75 f
+  encoding_inst/U3067/A2 (NR2D1BWP20P90)                          0.02      0.00       0.75 f
+  encoding_inst/U3067/ZN (NR2D1BWP20P90)                          0.02      0.02       0.77 r
+  encoding_inst/n3189 (net)                   3         0.00                0.00       0.77 r
+  encoding_inst/U3063/A2 (ND2D1BWP20P90)                          0.02      0.00       0.77 r
+  encoding_inst/U3063/ZN (ND2D1BWP20P90)                          0.02      0.02       0.79 f
+  encoding_inst/n3194 (net)                   3         0.00                0.00       0.79 f
+  encoding_inst/U3059/A2 (NR2D1BWP20P90)                          0.02      0.00       0.79 f
+  encoding_inst/U3059/ZN (NR2D1BWP20P90)                          0.02      0.02       0.80 r
+  encoding_inst/n3196 (net)                   3         0.00                0.00       0.80 r
+  encoding_inst/U4288/A2 (NR2D1BWP20P90)                          0.02      0.00       0.80 r
+  encoding_inst/U4288/ZN (NR2D1BWP20P90)                          0.01      0.01       0.82 f
+  encoding_inst/n3195 (net)                   1         0.00                0.00       0.82 f
+  encoding_inst/U3056/C (AOI211D1BWP20P90)                        0.01      0.00       0.82 f
+  encoding_inst/U3056/ZN (AOI211D1BWP20P90)                       0.03      0.02       0.83 r
+  encoding_inst/N513 (net)                    1         0.00                0.00       0.83 r
+  encoding_inst/counter_regx31x/D (SDFQD2BWP16P90)                0.03      0.00       0.83 r
+  data arrival time                                                                    0.83
+
+  clock CLK (rise edge)                                                     1.25       1.25
+  clock network delay (ideal)                                               0.20       1.45
+  clock uncertainty                                                        -0.05       1.40
+  encoding_inst/counter_regx31x/CP (SDFQD2BWP16P90)                         0.00       1.40 r
+  library setup time                                                       -0.03       1.37
+  data required time                                                                   1.37
+  --------------------------------------------------------------------------------------------
+  data required time                                                                   1.37
+  data arrival time                                                                   -0.83
+  --------------------------------------------------------------------------------------------
+  slack (MET)                                                                          0.54
+
+
+1
+zhan9673

@@ -1,0 +1,622 @@
+ 
+****************************************
+Report : reference
+Design : full_chip_encoding
+Version: U-2022.12-SP5
+Date   : Thu Dec  4 21:38:15 2025
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+encoding                       1213.056032       1   1213.056032  b, h, n
+-----------------------------------------------------------------------------
+Total 1 references                                   1213.056032
+
+****************************************
+Design: encoding 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AN2D1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.259200     152    39.398401
+AN4D1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.362880       6     2.177280
+AOI21D1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.259200      16     4.147200
+AOI22D1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.311040       1     0.311040
+AOI31D1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.311040      35    10.886400
+AOI211D1BWP20P90   N16ADFP_StdCelltt0p8v25c_ccs     0.311040     220    68.428803
+BUFFD1BWP16P90     N16ADFP_StdCelltt0p8v25c_ccs     0.207360       2     0.414720
+BUFFD1BWP20P90     N16ADFP_StdCelltt0p8v25c_ccs     0.207360       7     1.451520
+BUFFD2BWP20P90     N16ADFP_StdCelltt0p8v25c_ccs     0.259200       1     0.259200
+CKBD1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.207360       1     0.207360
+CKND1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.155520       7     1.088640
+CKND2D1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.259200       1     0.259200
+IAO21D1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.311040       2     0.622080
+IAOI21D1BWP20P90   N16ADFP_StdCelltt0p8v25c_ccs     0.414720       1     0.414720
+IND2D1BWP20P90     N16ADFP_StdCelltt0p8v25c_ccs     0.259200       4     1.036800
+INR2D1BWP20P90     N16ADFP_StdCelltt0p8v25c_ccs     0.259200       2     0.518400
+INR4D1BWP20P90     N16ADFP_StdCelltt0p8v25c_ccs     0.362880       2     0.725760
+INVD1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.155520     424    65.940483
+MAOI222D1BWP20P90  N16ADFP_StdCelltt0p8v25c_ccs     0.362880     248    89.994238
+MOAI22D1BWP20P90   N16ADFP_StdCelltt0p8v25c_ccs     0.466560       1     0.466560
+ND2D1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.207360     107    22.187520
+ND3D1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.259200      11     2.851200
+ND4D1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.311040       3     0.933120
+ND4D2BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.518400       1     0.518400
+NR2D1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.207360     400    82.944000
+NR3D1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.259200      22     5.702400
+NR4D1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.311040      32     9.953280
+OA21D1BWP20P90     N16ADFP_StdCelltt0p8v25c_ccs     0.311040       1     0.311040
+OAI21D1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.259200      52    13.478400
+OAI22D1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.311040       2     0.622080
+OAI31D1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.311040       3     0.933120
+OAI32D1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.362880       6     2.177280
+OAI33D1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.414720       1     0.414720
+OAI211D1BWP20P90   N16ADFP_StdCelltt0p8v25c_ccs     0.311040      58    18.040321
+OR3D1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.311040       1     0.311040
+OR4D1BWP20P90      N16ADFP_StdCelltt0p8v25c_ccs     0.362880       2     0.725760
+SDFQD1BWP20P90     N16ADFP_StdCelltt0p8v25c_ccs     1.140480      73    83.255043 n
+SDFQD2BWP16P90     N16ADFP_StdCelltt0p8v25c_ccs     1.140480     513   585.066261 n
+SNPS_CLOCK_GATE_HIGH_encoding_0     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_1     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_2     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_3     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_4     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_5     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_6     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_7     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_8     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_9     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_10     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_11     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_12     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_13     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_14     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_15     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_16     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_17     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_18     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_19     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_20     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_21     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_22     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_23     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_24     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_25     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_26     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_27     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_28     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_29     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_30     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_31     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_32     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_33     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_34     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_35     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_36     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_37     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_38     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_39     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_40     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_41     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_42     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_43     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_44     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_45     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_46     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_47     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_48     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_49     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_50     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_51     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_52     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_53     0.829440       1     0.829440 b, h
+SNPS_CLOCK_GATE_HIGH_encoding_54     0.829440       1     0.829440 b, h
+XNR3D1BWP20P90     N16ADFP_StdCelltt0p8v25c_ccs     0.984960      49    48.263041
+-----------------------------------------------------------------------------
+Total 94 references                                  1213.056032
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_0 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_1 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_2 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_3 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_4 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_5 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_6 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_7 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_8 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_9 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_10 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_11 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_12 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_13 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_14 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_15 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_16 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_17 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_18 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_19 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_20 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_21 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_22 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_23 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_24 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_25 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_26 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_27 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_28 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_29 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_30 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_31 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_32 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_33 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_34 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_35 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_36 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_37 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_38 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_39 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_40 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_41 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_42 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_43 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_44 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_45 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_46 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_47 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_48 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_49 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_50 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_51 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_52 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_53 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+
+****************************************
+Design: SNPS_CLOCK_GATE_HIGH_encoding_54 
+****************************************
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+CKLNQD1BWP20P90    N16ADFP_StdCelltt0p8v25c_ccs     0.829440       1     0.829440 b
+-----------------------------------------------------------------------------
+Total 1 references                                      0.829440
+1

@@ -1,0 +1,17 @@
+Warning: The congestion map is out dated. Specify -rerun_global_router option to regenerate one.
+
+****************************************
+Report : congestion
+Design : full_chip_encoding
+Version: R-2020.09-SP6
+Date   : Thu Dec  4 23:05:47 2025
+****************************************
+
+Layer     |    overflow     |              # GRCs has
+Name      |  total  |  max  | overflow (%)      | max overflow
+---------------------------------------------------------------
+Both Dirs |   22178 |    12 |    9800  ( 1.02%) |       1
+H routing |    5967 |    10 |    3191  ( 0.66%) |       2
+V routing |   16211 |    12 |    6609  ( 1.37%) |       1
+
+1

@@ -1,0 +1,185 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -input_pins
+        -nets
+        -max_paths 1
+        -transition_time
+        -capacitance
+Design : full_chip_hyperdimensional_module
+Version: U-2022.12-SP5
+Date   : Tue Dec  2 11:31:27 2025
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: nom_pvt   Library: dw_foundation.sldb
+Wire Load Model Mode: top
+
+  Startpoint: hyperdimensional_module_inst/HDB/langVectorsMem_reg[0][0]
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: CLK
+  Path Type: max
+
+  Point                                                                                                  Fanout       Cap     Trans      Incr       Path
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                                                                                  0.00       0.00
+  clock network delay (ideal)                                                                                                            0.20       0.20
+  hyperdimensional_module_inst/HDB/langVectorsMem_reg[0][0]/clocked_on (**SEQGEN**)                                            0.00      0.00 #     0.20 r
+  hyperdimensional_module_inst/HDB/langVectorsMem_reg[0][0]/Q (**SEQGEN**)                                                     0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/langVectorsMem[0][0] (net)                                              1         0.00                0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/langVector[0] (hamming_distance_element_N500_PRECISION9)                          0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/langVector[0] (net)                                           0.00                0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C74/D0_0 (*MUX_OP_512_9_2)                                              0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C74/Z_0 (*MUX_OP_512_9_2)                                               0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/N15 (net)                                           1         0.00                0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C84/A (GTECH_XOR2)                                                      0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C84/Z (GTECH_XOR2)                                                      0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/N17 (net)                                           1         0.00                0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/B_11/A (GTECH_BUF)                                                      0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/B_11/Z (GTECH_BUF)                                                      0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/N18 (net)                                          10         0.00                0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C72/DATA2_0 (*SELECT_OP_3.9_3.1_9)                                      0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C72/Z_0 (*SELECT_OP_3.9_3.1_9)                                          0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/N28 (net)                                           1         0.00                0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]/synch_enable (**SEQGEN**)                               0.00      0.00       0.20 r
+  data arrival time                                                                                                                                 0.20
+
+  clock CLK (rise edge)                                                                                                                  1.25       1.25
+  clock network delay (ideal)                                                                                                            0.20       1.45
+  clock uncertainty                                                                                                                     -0.05       1.40
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]/clocked_on (**SEQGEN**)                                           0.00       1.40 r
+  library setup time                                                                                                                     0.00       1.40
+  data required time                                                                                                                                1.40
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                                1.40
+  data arrival time                                                                                                                                -0.20
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                                       1.20
+
+
+  Startpoint: argmax (input port clocked by CLK)
+  Endpoint: hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: inputs
+  Path Type: max
+
+  Point                                                                                            Fanout       Cap     Trans      Incr       Path
+  ---------------------------------------------------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                                                                            0.00       0.00
+  clock network delay (ideal)                                                                                                      0.20       0.20
+  input external delay                                                                                                             0.12       0.32 f
+  argmax (in)                                                                                                            0.00      0.00       0.32 f
+  argmax (net)                                                                                      23         0.00                0.00       0.32 f
+  hyperdimensional_module_inst/argmax (hyperdimensional_module)                                                                    0.00       0.32 f
+  hyperdimensional_module_inst/argmax (net)                                                                    0.00                0.00       0.32 f
+  hyperdimensional_module_inst/HDB/argmax (hamming_distance_block_N500_PRECISION9_NUMLANG22_LOG_NUMLANG5)                          0.00       0.32 f
+  hyperdimensional_module_inst/HDB/argmax (net)                                                                0.00                0.00       0.32 f
+  hyperdimensional_module_inst/HDB/I_92/A (GTECH_NOT)                                                                    0.00      0.00       0.32 f
+  hyperdimensional_module_inst/HDB/I_92/Z (GTECH_NOT)                                                                    0.00      0.00       0.32 r
+  hyperdimensional_module_inst/HDB/_0_net_ (net)                                                     2         0.00                0.00       0.32 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/enable (hamming_distance_element_N500_PRECISION9)                           0.00       0.32 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/enable (net)                                            0.00                0.00       0.32 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C88/A (GTECH_AND2)                                                0.00      0.00       0.32 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C88/Z (GTECH_AND2)                                                0.00      0.00       0.32 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/N46 (net)                                     3         0.00                0.00       0.32 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C73/CONTROL2_0 (*SELECT_OP_2.9_2.1_9)                             0.00      0.00       0.32 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C73/Z_0 (*SELECT_OP_2.9_2.1_9)                                    0.00      0.00       0.32 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/N29 (net)                                     1         0.00                0.00       0.32 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]/next_state (**SEQGEN**)                           0.00      0.00       0.32 r
+  data arrival time                                                                                                                           0.32
+
+  clock CLK (rise edge)                                                                                                            1.25       1.25
+  clock network delay (ideal)                                                                                                      0.20       1.45
+  clock uncertainty                                                                                                               -0.05       1.40
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]/clocked_on (**SEQGEN**)                                     0.00       1.40 r
+  library setup time                                                                                                               0.00       1.40
+  data required time                                                                                                                          1.40
+  ---------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                          1.40
+  data arrival time                                                                                                                          -0.32
+  ---------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                                 1.08
+
+
+  Startpoint: hyperdimensional_module_inst/HDB/bestMatchID_reg[0]
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: bestMatchID[0]
+            (output port clocked by CLK)
+  Path Group: output
+  Path Type: max
+
+  Point                                                                                                    Fanout       Cap     Trans      Incr       Path
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                                                                                    0.00       0.00
+  clock network delay (ideal)                                                                                                              0.20       0.20
+  hyperdimensional_module_inst/HDB/bestMatchID_reg[0]/clocked_on (**SEQGEN**)                                                    0.00      0.00 #     0.20 r
+  hyperdimensional_module_inst/HDB/bestMatchID_reg[0]/Q (**SEQGEN**)                                                             0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/bestMatchID[0] (net)                                                      1         0.00                0.00       0.20 r
+  hyperdimensional_module_inst/HDB/bestMatchID[0] (hamming_distance_block_N500_PRECISION9_NUMLANG22_LOG_NUMLANG5)                          0.00       0.20 r
+  hyperdimensional_module_inst/bestMatchID[0] (net)                                                                    0.00                0.00       0.20 r
+  hyperdimensional_module_inst/bestMatchID[0] (hyperdimensional_module)                                                                    0.00       0.20 r
+  bestMatchID[0] (net)                                                                                                 0.00                0.00       0.20 r
+  bestMatchID[0] (out)                                                                                                           0.00      0.00       0.20 r
+  data arrival time                                                                                                                                   0.20
+
+  clock CLK (rise edge)                                                                                                                    1.25       1.25
+  clock network delay (ideal)                                                                                                              0.20       1.45
+  clock uncertainty                                                                                                                       -0.05       1.40
+  output external delay                                                                                                                   -0.12       1.28
+  data required time                                                                                                                                  1.28
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                                  1.28
+  data arrival time                                                                                                                                  -0.20
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                                         1.08
+
+
+  Startpoint: hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]
+              (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]
+            (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: reg2reg
+  Path Type: max
+
+  Point                                                                                    Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                                                                    0.00       0.00
+  clock network delay (ideal)                                                                                              0.20       0.20
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]/clocked_on (**SEQGEN**)                   0.00      0.00 #     0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]/Q (**SEQGEN**)                            0.00      0.00       0.20 f
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance[0] (net)                     4         0.00                0.00       0.20 f
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/add_29/A_0 (*ADD_UNS_OP_9_1_9)                                      0.00       0.20 f
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/add_29/net71552 (net)                           0.00                0.00       0.20 f
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/add_29/*cell*5346/A[0] (DW01_inc_width9)                            0.00       0.20 f
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/add_29/*cell*5346/A[0] (net)                    0.00                0.00       0.20 f
+  ...
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/add_29/*cell*5346/SUM[0] (DW01_inc_width9)                          0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/add_29/net71561 (net)                           0.00                0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/add_29/Z_0 (*ADD_UNS_OP_9_1_9)                                      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/N19 (net)                                       0.00                0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C73/DATA2_0 (*SELECT_OP_2.9_2.1_9)                        0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/C73/Z_0 (*SELECT_OP_2.9_2.1_9)                            0.00      0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/N29 (net)                             1         0.00                0.00       0.20 r
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]/next_state (**SEQGEN**)                   0.00      0.00       0.20 r
+  data arrival time                                                                                                                   0.20
+
+  clock CLK (rise edge)                                                                                                    1.25       1.25
+  clock network delay (ideal)                                                                                              0.20       1.45
+  clock uncertainty                                                                                                       -0.05       1.40
+  hyperdimensional_module_inst/HDB/GEN[0].HD_element_i/distance_reg[0]/clocked_on (**SEQGEN**)                             0.00       1.40 r
+  library setup time                                                                                                       0.00       1.40
+  data required time                                                                                                                  1.40
+  -------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                                                  1.40
+  data arrival time                                                                                                                  -0.20
+  -------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                                         1.20
+
+
+1
+zhan9673

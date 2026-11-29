@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : area
+Design : full_chip_encoding
+Version: U-2022.12-SP5
+Date   : Thu Dec  4 21:38:15 2025
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    N16ADFP_StdCelltt0p8v25c_ccs (File: /soft/ece_soft_2/TSMCHOME/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCelltt0p8v25c_ccs.db)
+
+Number of ports:                          344
+Number of nets:                          2818
+Number of cells:                         2581
+Number of combinational cells:           1884
+Number of sequential cells:               641
+Number of macros/black boxes:               0
+Number of buf/inv:                        442
+Number of references:                       1
+
+Combinational area:                499.115528
+Buf/Inv area:                       69.361923
+Noncombinational area:             713.940504
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                  1213.056032
+Total area:                 undefined
+1

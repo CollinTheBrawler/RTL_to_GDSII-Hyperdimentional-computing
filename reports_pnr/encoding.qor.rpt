@@ -1,0 +1,136 @@
+****************************************
+Report : qor
+Design : full_chip_encoding
+Version: R-2020.09-SP6
+Date   : Fri Dec  5 20:07:08 2025
+****************************************
+Information: The stitching and editing of coupling caps is turned OFF for design 'encoding:full_chip_encoding.design'. (TIM-125)
+Information: Design full_chip_encoding has 2824 nets, 3 global routed, 2819 detail routed. (NEX-024)
+Information: The RC mode used is DR for design 'full_chip_encoding'. (NEX-022)
+---extraction options---
+Corner: default
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ late_rde_cap_scale            : 1
+ late_rde_res_scale            : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+ early_rde_cap_scale           : 1
+ early_rde_res_scale           : 1
+Global options:
+ reference_direction       : use_from_tluplus
+ real_metalfill_extraction : none
+ virtual_shield_extraction : true
+---app options---
+ host.max_cores                   : 16
+ extract.connect_open           : true
+ extract.incremental_extraction : true
+ extract.enable_coupling_cap    : false
+Extracting design: full_chip_encoding 
+Information: coupling capacitance is lumped to ground. (NEX-030)
+Information: 2822 nets are successfully extracted. (NEX-028)
+Warning: Advanced receiver model has not been enabled for detailed routed design. (TIM-204)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 2822, routed nets = 2822, across physical hierarchy nets = 0, parasitics cached nets = 2822, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+Information: Timer using 'CRPR'. (TIM-050)
+
+
+Scenario           'default'
+Timing Path Group  'inputs'
+----------------------------------------
+Levels of Logic:                      6
+Critical Path Length:              0.95
+Critical Path Slack:               0.24
+Critical Path Clk Period:          1.25
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'default'
+Timing Path Group  'output'
+----------------------------------------
+Levels of Logic:                      4
+Critical Path Length:              0.19
+Critical Path Slack:               0.95
+Critical Path Clk Period:          1.25
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'default'
+Timing Path Group  'reg2reg'
+----------------------------------------
+Levels of Logic:                     11
+Critical Path Length:              1.16
+Critical Path Slack:               0.06
+Critical Path Clk Period:          1.25
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+
+Cell Count
+----------------------------------------
+Hierarchical Cell Count:             56
+Hierarchical Port Count:            436
+Leaf Cell Count:                   2814
+Buf/Inv Cell Count:                 722
+Buf Cell Count:                     209
+Inv Cell Count:                     513
+CT Buf/Inv Cell Count:                0
+Combinational Cell Count:          2173
+   Single-bit Isolation Cell Count:                        0
+   Multi-bit Isolation Cell Count:                         0
+   Isolation Cell Banking Ratio:                           0.00%
+   Single-bit Level Shifter Cell Count:                    0
+   Multi-bit Level Shifter Cell Count:                     0
+   Level Shifter Cell Banking Ratio:                       0.00%
+   Single-bit ELS Cell Count:                              0
+   Multi-bit ELS Cell Count:                               0
+   ELS Cell Banking Ratio:                                 0.00%
+Sequential Cell Count:              641
+   Integrated Clock-Gating Cell Count:                     55
+   Sequential Macro Cell Count:                            0
+   Single-bit Sequential Cell Count:                       586
+   Multi-bit Sequential Cell Count:                        0
+   Sequential Cell Banking Ratio:                          0.00%
+   BitsPerflop:                                            1.00
+Macro Count:                          0
+----------------------------------------
+
+
+Area
+----------------------------------------
+Combinational Area:              647.43
+Noncombinational Area:           724.78
+Buf/Inv Area:                    210.73
+Total Buffer Area:                94.04
+Total Inverter Area:             116.69
+Macro/Black Box Area:              0.00
+Net Area:                             0
+Net XLength:                   86126.20
+Net YLength:                   27130.98
+----------------------------------------
+Cell Area (netlist):                           1372.20
+Cell Area (netlist and physical only):         1372.20
+Net Length:                   113257.18
+
+
+Design Rules
+----------------------------------------
+Total Number of Nets:              2827
+Nets with Violations:                 4
+Max Trans Violations:                 4
+Max Cap Violations:                   0
+----------------------------------------
+
+1

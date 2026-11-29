@@ -1,0 +1,55 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 1
+        -report_by design
+        -input_pins
+        -nets
+        -transition_time
+        -capacitance
+Design : full_chip_encoding
+Version: R-2020.09-SP6
+Date   : Fri Dec  5 00:55:48 2025
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Startpoint: encoding_inst/letterEncoding_regx0xx0x (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: encoding_inst/letterVector_regx38x (rising edge-triggered flip-flop clocked by CLK)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: reg2reg
+  Path Type: min
+
+  Point                                          Fanout    Cap      Trans      Incr      Path  
+  ----------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                        0.00      0.00
+  clock network delay (propagated)                                             0.13      0.13
+
+  encoding_inst/letterEncoding_regx0xx0x/CP (SDFQD1BWP16P90)         0.01      0.00      0.13 r
+  encoding_inst/letterEncoding_regx0xx0x/Q (SDFQD1BWP16P90)          0.03      0.06      0.19 f
+  encoding_inst/letterEncoding[0][0] (net)          3      0.01
+  encoding_inst/U3499/B (OAI31D1BWP16P90)                            0.03      0.00      0.19 f
+  encoding_inst/U3499/ZN (OAI31D1BWP16P90)                           0.01      0.02      0.20 r
+  encoding_inst/n2650 (net)                         1      0.00
+  encoding_inst/RBINV_328/I (INVD1BWP16P90)                          0.01      0.00      0.20 r
+  encoding_inst/RBINV_328/ZN (INVD1BWP16P90)                         0.01      0.01      0.21 f
+  encoding_inst/net_aps_328 (net)                   1      0.00
+  encoding_inst/letterVector_regx38x/D (SDFQD1BWP16P90)              0.01      0.00      0.21 f
+  data arrival time                                                                      0.21
+
+  clock CLK (rise edge)                                                        0.00      0.00
+  clock network delay (propagated)                                             0.19      0.19
+  clock reconvergence pessimism                                               -0.00      0.19
+  encoding_inst/letterVector_regx38x/CP (SDFQD1BWP16P90)             0.09      0.00      0.19 r
+  library hold time                                                            0.02      0.21
+  data required time                                                                     0.21
+  ----------------------------------------------------------------------------------------------------
+  data required time                                                                     0.21
+  data arrival time                                                                     -0.21
+  ----------------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+1

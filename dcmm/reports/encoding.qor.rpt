@@ -1,0 +1,122 @@
+ 
+****************************************
+Report : qor
+Design : full_chip_encoding
+Version: U-2022.12-SP5
+Date   : Thu Dec  4 21:38:15 2025
+****************************************
+
+
+  Timing Path Group 'CLK'
+  -----------------------------------
+  Levels of Logic:               5.00
+  Critical Path Length:          0.27
+  Critical Path Slack:           0.90
+  Critical Path Clk Period:      1.25
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'inputs'
+  -----------------------------------
+  Levels of Logic:               5.00
+  Critical Path Length:          0.76
+  Critical Path Slack:           0.28
+  Critical Path Clk Period:      1.25
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'output'
+  -----------------------------------
+  Levels of Logic:               1.00
+  Critical Path Length:          0.08
+  Critical Path Slack:           1.00
+  Critical Path Clk Period:      1.25
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'reg2reg'
+  -----------------------------------
+  Levels of Logic:              20.00
+  Critical Path Length:          0.63
+  Critical Path Slack:           0.54
+  Critical Path Clk Period:      1.25
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:         -0.01
+  Total Hold Violation:         -7.72
+  No. of Hold Violations:      822.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         56
+  Hierarchical Port Count:        282
+  Leaf Cell Count:               2525
+  Buf/Inv Cell Count:             442
+  Buf Cell Count:                  11
+  Inv Cell Count:                 431
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:      1884
+  Sequential Cell Count:          641
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:      499.115528
+  Noncombinational Area:   713.940504
+  Buf/Inv Area:             69.361923
+  Total Buffer Area:             2.33
+  Total Inverter Area:          67.03
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  -----------------------------------
+  Cell Area:              1213.056032
+  Design Area:            1213.056032
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:          2536
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: ece-kh2120-32.ece.umn.edu
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.00
+  Logic Optimization:                  0.15
+  Mapping Optimization:               21.36
+  -----------------------------------------
+  Overall Compile Time:               69.65
+  Overall Compile Wall Clock Time:    71.83
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.00  TNS: 0.00  Number of Violating Paths: 0
+
+
+  Design (Hold)  WNS: 0.01  TNS: 7.72  Number of Violating Paths: 822
+
+  --------------------------------------------------------------------
+
+
+1

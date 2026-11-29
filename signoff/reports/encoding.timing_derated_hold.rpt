@@ -1,0 +1,346 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-nets
+	-max_paths 1
+	-group inputs
+	-transition_time
+	-capacitance
+	-sort_by slack
+Design : full_chip_encoding
+Version: P-2019.03-SP5
+Date   : Fri Dec  5 21:26:21 2025
+****************************************
+
+
+  Startpoint: inputLetter[1]
+               (input port clocked by CLK)
+  Endpoint: encoding_inst/letterVector_regx30x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: inputs
+  Path Type: min
+  Min Data Paths Derating Factor  : 0.90(cell)  1.10(net)
+  Min Clock Paths Derating Factor : 0.90(cell)  1.10(net)
+  Max Clock Paths Derating Factor : 1.05(cell)  1.00(net)
+
+  Point                                                Fanout    Cap      Trans       Incr       Path
+  ------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                    0.00       0.00       0.00
+  clock network delay (ideal)                                                         0.20       0.20
+  input external delay                                                                0.12       0.33 f
+  inputLetter[1] (in)                                                      0.20       0.00 &     0.33 f
+  inputLetter[1] (net)                                    9     0.03 
+  encoding_inst/U3222/A1 (ND3D1BWP16P90)                                   0.20       0.01 *     0.34 f
+  encoding_inst/U3222/ZN (ND3D1BWP16P90)                                   0.03       0.04 *     0.38 r
+  encoding_inst/n2655 (net)                               4     0.01 
+  encoding_inst/U3247/A3 (AOI31D1BWP16P90)                                 0.03       0.00 *     0.38 r
+  encoding_inst/U3247/ZN (AOI31D1BWP16P90)                                 0.01       0.02 *     0.40 f
+  encoding_inst/n2448 (net)                               1     0.00 
+  encoding_inst/letterVector_regx30x/D (SDFQD1BWP16P90)                    0.01       0.00 *     0.40 f
+  data arrival time                                                                              0.40
+
+  clock CLK (rise edge)                                                    0.00       0.00       0.00
+  clock network delay (ideal)                                                         0.20       0.20
+  clock reconvergence pessimism                                                       0.00       0.20
+  clock uncertainty                                                                   0.05       0.25
+  encoding_inst/letterVector_regx30x/CP (SDFQD1BWP16P90)                                         0.25 r
+  library hold time                                                                   0.02 *     0.27
+  data required time                                                                             0.27
+  ------------------------------------------------------------------------------------------------------
+  data required time                                                                             0.27
+  data arrival time                                                                             -0.40
+  ------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.13
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-nets
+	-max_paths 1
+	-group output
+	-transition_time
+	-capacitance
+	-sort_by slack
+Design : full_chip_encoding
+Version: P-2019.03-SP5
+Date   : Fri Dec  5 21:26:21 2025
+****************************************
+
+
+  Startpoint: encoding_inst/textVector_regx4x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: textVector[4]
+               (output port clocked by CLK)
+  Path Group: output
+  Path Type: min
+  Min Data Paths Derating Factor  : 0.90(cell)  1.10(net)
+  Min Clock Paths Derating Factor : 0.90(cell)  1.10(net)
+  Max Clock Paths Derating Factor : 1.05(cell)  1.00(net)
+
+  Point                                                   Fanout    Cap      Trans       Incr       Path
+  ---------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00       0.00
+  clock network delay (ideal)                                                            0.20       0.20
+  encoding_inst/textVector_regx4x/CP (SDFQD4BWP16P90LVT)                      0.00       0.00       0.20 r
+  encoding_inst/textVector_regx4x/Q (SDFQD4BWP16P90LVT)                       0.01       0.03 *     0.23 f
+  encoding_inst/textVector[4] (net)                          2     0.02 
+  placePI_45_1257/I (BUFFD4BWP16P90LVT)                                       0.06       0.02 *     0.25 f
+  placePI_45_1257/Z (BUFFD4BWP16P90LVT)                                       0.01       0.01 *     0.26 f
+  clock_optgre_d_INV_27_f_2 (net)                            1     0.00 
+  clock_optgre_d_INV_36_inst_7254/I (CKND4BWP16P90)                           0.01       0.00 *     0.26 f
+  clock_optgre_d_INV_36_inst_7254/ZN (CKND4BWP16P90)                          0.01       0.01 *     0.27 r
+  clock_optgre_d_INV_36_2 (net)                              1     0.01 
+  clock_optgre_d_INV_27_f_inst_7253/I (CKND16BWP16P90LVT)                     0.02       0.00 *     0.27 r
+  clock_optgre_d_INV_27_f_inst_7253/ZN (CKND16BWP16P90LVT)                    0.00     213.76 *   214.03 f
+  textVector[4] (net)                                        1     0.01 
+  textVector[4] (out)                                                         0.00     229.51 *   443.54 f
+  data arrival time                                                                               443.54
+
+  clock CLK (rise edge)                                                       0.00       0.00       0.00
+  clock network delay (ideal)                                                            0.20       0.20
+  clock reconvergence pessimism                                                          0.00       0.20
+  clock uncertainty                                                                      0.05       0.25
+  output external delay                                                                 -0.12       0.13
+  data required time                                                                                0.12
+  ---------------------------------------------------------------------------------------------------------
+  data required time                                                                                0.12
+  data arrival time                                                                              -443.54
+  ---------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     443.42
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-nets
+	-max_paths 1
+	-group reg2reg
+	-transition_time
+	-capacitance
+	-sort_by slack
+Design : full_chip_encoding
+Version: P-2019.03-SP5
+Date   : Fri Dec  5 21:26:21 2025
+****************************************
+
+
+  Startpoint: encoding_inst/letterVector_regx11x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: encoding_inst/letter_3_regx11x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: reg2reg
+  Path Type: min
+  Min Data Paths Derating Factor  : 0.90(cell)  1.10(net)
+  Min Clock Paths Derating Factor : 0.90(cell)  1.10(net)
+  Max Clock Paths Derating Factor : 1.05(cell)  1.00(net)
+
+  Point                                                 Fanout    Cap      Trans       Incr       Path
+  -------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                     0.00       0.00       0.00
+  clock network delay (ideal)                                                          0.20       0.20
+  encoding_inst/letterVector_regx11x/CP (SDFQD1BWP16P90)                    0.00       0.00       0.20 r
+  encoding_inst/letterVector_regx11x/Q (SDFQD1BWP16P90)                     0.01       0.05 *     0.25 f
+  encoding_inst/letterVector[11] (net)                     2     0.00 
+  encoding_inst/U4376/A1 (AN2D1BWP20P90)                                    0.01       0.00 *     0.25 f
+  encoding_inst/U4376/Z (AN2D1BWP20P90)                                     0.01       0.01 *     0.26 f
+  encoding_inst/N977 (net)                                 1     0.00 
+  encoding_inst/letter_3_regx11x/D (SDFQD1BWP16P90)                         0.01       0.00 *     0.26 f
+  data arrival time                                                                               0.26
+
+  clock CLK (rise edge)                                                     0.00       0.00       0.00
+  clock network delay (ideal)                                                          0.20       0.20
+  clock reconvergence pessimism                                                        0.00       0.20
+  clock uncertainty                                                                    0.05       0.25
+  encoding_inst/letter_3_regx11x/CP (SDFQD1BWP16P90)                                              0.25 r
+  library hold time                                                                    0.03 *     0.28
+  data required time                                                                              0.28
+  -------------------------------------------------------------------------------------------------------
+  data required time                                                                              0.28
+  data arrival time                                                                              -0.26
+  -------------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                               -0.02
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-nets
+	-max_paths 1
+	-group inputs
+	-transition_time
+	-capacitance
+	-sort_by slack
+Design : full_chip_encoding
+Version: P-2019.03-SP5
+Date   : Fri Dec  5 21:27:46 2025
+****************************************
+
+
+  Startpoint: inputLetter[1]
+               (input port clocked by CLK)
+  Endpoint: encoding_inst/letterVector_regx30x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: inputs
+  Path Type: min
+  Min Data Paths Derating Factor  : 0.90(cell)  1.10(net)
+  Min Clock Paths Derating Factor : 0.90(cell)  1.10(net)
+  Max Clock Paths Derating Factor : 1.05(cell)  1.00(net)
+
+  Point                                                Fanout    Cap      Trans       Incr       Path
+  ------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                    0.00       0.00       0.00
+  clock network delay (ideal)                                                         0.20       0.20
+  input external delay                                                                0.12       0.33 f
+  inputLetter[1] (in)                                                      0.20       0.00 &     0.33 f
+  inputLetter[1] (net)                                    9     0.03 
+  encoding_inst/U3222/A1 (ND3D1BWP16P90)                                   0.20       0.01 *     0.34 f
+  encoding_inst/U3222/ZN (ND3D1BWP16P90)                                   0.03       0.04 *     0.38 r
+  encoding_inst/n2655 (net)                               4     0.01 
+  encoding_inst/U3247/A3 (AOI31D1BWP16P90)                                 0.03       0.00 *     0.38 r
+  encoding_inst/U3247/ZN (AOI31D1BWP16P90)                                 0.01       0.02 *     0.40 f
+  encoding_inst/n2448 (net)                               1     0.00 
+  encoding_inst/letterVector_regx30x/D (SDFQD1BWP16P90)                    0.01       0.00 *     0.40 f
+  data arrival time                                                                              0.40
+
+  clock CLK (rise edge)                                                    0.00       0.00       0.00
+  clock network delay (ideal)                                                         0.20       0.20
+  clock reconvergence pessimism                                                       0.00       0.20
+  clock uncertainty                                                                   0.05       0.25
+  encoding_inst/letterVector_regx30x/CP (SDFQD1BWP16P90)                                         0.25 r
+  library hold time                                                                   0.02 *     0.27
+  data required time                                                                             0.27
+  ------------------------------------------------------------------------------------------------------
+  data required time                                                                             0.27
+  data arrival time                                                                             -0.40
+  ------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                    0.13
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-nets
+	-max_paths 1
+	-group output
+	-transition_time
+	-capacitance
+	-sort_by slack
+Design : full_chip_encoding
+Version: P-2019.03-SP5
+Date   : Fri Dec  5 21:27:46 2025
+****************************************
+
+
+  Startpoint: encoding_inst/textVector_regx4x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: textVector[4]
+               (output port clocked by CLK)
+  Path Group: output
+  Path Type: min
+  Min Data Paths Derating Factor  : 0.90(cell)  1.10(net)
+  Min Clock Paths Derating Factor : 0.90(cell)  1.10(net)
+  Max Clock Paths Derating Factor : 1.05(cell)  1.00(net)
+
+  Point                                                   Fanout    Cap      Trans       Incr       Path
+  ---------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                       0.00       0.00       0.00
+  clock network delay (ideal)                                                            0.20       0.20
+  encoding_inst/textVector_regx4x/CP (SDFQD4BWP16P90LVT)                      0.00       0.00       0.20 r
+  encoding_inst/textVector_regx4x/Q (SDFQD4BWP16P90LVT)                       0.01       0.03 *     0.23 f
+  encoding_inst/textVector[4] (net)                          2     0.02 
+  placePI_45_1257/I (BUFFD4BWP16P90LVT)                                       0.06       0.02 *     0.25 f
+  placePI_45_1257/Z (BUFFD4BWP16P90LVT)                                       0.01       0.01 *     0.26 f
+  clock_optgre_d_INV_27_f_2 (net)                            1     0.00 
+  clock_optgre_d_INV_36_inst_7254/I (CKND4BWP16P90)                           0.01       0.00 *     0.26 f
+  clock_optgre_d_INV_36_inst_7254/ZN (CKND4BWP16P90)                          0.01       0.01 *     0.27 r
+  clock_optgre_d_INV_36_2 (net)                              1     0.01 
+  clock_optgre_d_INV_27_f_inst_7253/I (CKND16BWP16P90LVT)                     0.02       0.00 *     0.27 r
+  clock_optgre_d_INV_27_f_inst_7253/ZN (CKND16BWP16P90LVT)                    0.00     213.76 *   214.03 f
+  textVector[4] (net)                                        1     0.01 
+  textVector[4] (out)                                                         0.00     229.51 *   443.54 f
+  data arrival time                                                                               443.54
+
+  clock CLK (rise edge)                                                       0.00       0.00       0.00
+  clock network delay (ideal)                                                            0.20       0.20
+  clock reconvergence pessimism                                                          0.00       0.20
+  clock uncertainty                                                                      0.05       0.25
+  output external delay                                                                 -0.12       0.13
+  data required time                                                                                0.12
+  ---------------------------------------------------------------------------------------------------------
+  data required time                                                                                0.12
+  data arrival time                                                                              -443.54
+  ---------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                     443.42
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-nets
+	-max_paths 1
+	-group reg2reg
+	-transition_time
+	-capacitance
+	-sort_by slack
+Design : full_chip_encoding
+Version: P-2019.03-SP5
+Date   : Fri Dec  5 21:27:46 2025
+****************************************
+
+
+  Startpoint: encoding_inst/letterVector_regx11x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: encoding_inst/letter_3_regx11x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: reg2reg
+  Path Type: min
+  Min Data Paths Derating Factor  : 0.90(cell)  1.10(net)
+  Min Clock Paths Derating Factor : 0.90(cell)  1.10(net)
+  Max Clock Paths Derating Factor : 1.05(cell)  1.00(net)
+
+  Point                                                 Fanout    Cap      Trans       Incr       Path
+  -------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                     0.00       0.00       0.00
+  clock network delay (ideal)                                                          0.20       0.20
+  encoding_inst/letterVector_regx11x/CP (SDFQD1BWP16P90)                    0.00       0.00       0.20 r
+  encoding_inst/letterVector_regx11x/Q (SDFQD1BWP16P90)                     0.01       0.05 *     0.25 f
+  encoding_inst/letterVector[11] (net)                     2     0.00 
+  encoding_inst/U4376/A1 (AN2D1BWP20P90)                                    0.01       0.00 *     0.25 f
+  encoding_inst/U4376/Z (AN2D1BWP20P90)                                     0.01       0.01 *     0.26 f
+  encoding_inst/N977 (net)                                 1     0.00 
+  encoding_inst/letter_3_regx11x/D (SDFQD1BWP16P90)                         0.01       0.00 *     0.26 f
+  data arrival time                                                                               0.26
+
+  clock CLK (rise edge)                                                     0.00       0.00       0.00
+  clock network delay (ideal)                                                          0.20       0.20
+  clock reconvergence pessimism                                                        0.00       0.20
+  clock uncertainty                                                                    0.05       0.25
+  encoding_inst/letter_3_regx11x/CP (SDFQD1BWP16P90)                                              0.25 r
+  library hold time                                                                    0.03 *     0.28
+  data required time                                                                              0.28
+  -------------------------------------------------------------------------------------------------------
+  data required time                                                                              0.28
+  data arrival time                                                                              -0.26
+  -------------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                               -0.02
+
+
+1

@@ -1,0 +1,62 @@
+Warning: Main library 'dw_foundation.sldb' does not specify the following units required for power: 'Leakage Power, Capacitance, Voltage, Time'. (PWR-424)
+Information: Propagating switching activity (high effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+Warning: Design has unannotated black box outputs. (PWR-428)
+ 
+****************************************
+Report : power
+        -analysis_effort high
+        -verbose
+Design : full_chip_hyperdimensional_module
+Version: U-2022.12-SP5
+Date   : Tue Dec  2 11:13:45 2025
+****************************************
+
+
+Library(s) Used:
+
+    gtech (File: /soft/ece_soft_1/synopsys/syn_2022.12/libraries/syn/gtech.db)
+
+
+Operating Conditions: nom_pvt   Library: dw_foundation.sldb
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 5    
+Power-specific unit information :
+    Voltage Units = Unitless
+    Capacitance Units = Unitless
+    Time Units = Unitless
+    Dynamic Power Units = Unitless    (derived from V,C,T units)
+    Leakage Power Units = Unitless
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =   0.0000     (0%)
+  Net Switching Power  = 368.1946   (100%)
+                         ---------
+Total Dynamic Power    = 368.1946   (100%)
+
+Cell Leakage Power     =   0.0000 
+
+Error: Either dynamic power or leakage power, in the library, is unitless. Unable to display complete power group summary. (PWR-799)
+                 Internal         Switching           Leakage            Total                         Cell
+Power Group      Power            Power               Power              Power   (   %    )  Attrs  Count
+---------------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000               NA   (     N/A)             0
+memory             0.0000            0.0000            0.0000               NA   (     N/A)            0
+black_box          0.0000            0.0000            0.0000               NA   (     N/A)            0
+clock_network      0.0000            0.0000            0.0000               NA   (     N/A)           0
+                                                                                             i
+register           0.0000          368.1946            0.0000               NA   (     N/A)            32255
+sequential         0.0000            0.0000            0.0000               NA   (     N/A)            0
+combinational      0.0000            0.0000            0.0000               NA   (     N/A)            71703
+---------------------------------------------------------------------------------------------------------
+Total              0.0000          368.1946            0.0000               NA        
+1
+zhan9673

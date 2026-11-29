@@ -1,0 +1,8 @@
+Warning: Can't read link_library file 'your_library.db'. (UID-3)
+
+  Linking design 'hyperdimensional_module'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (4 designs)               /home/zhan9673/proj/dc/hyperdimensional_module.db, etc
+
+1

@@ -1,0 +1,212 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-input_pins
+	-nets
+	-max_paths 1
+	-group inputs
+	-transition_time
+	-capacitance
+	-sort_by slack
+Design : full_chip_encoding
+Version: P-2019.03-SP5
+Date   : Fri Dec  5 21:26:17 2025
+****************************************
+
+
+  Startpoint: letterReady
+               (input port clocked by CLK)
+  Endpoint: encoding_inst/posCounter_regx19xx2x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: inputs
+  Path Type: max
+
+  Point                                                    Fanout    Cap      Trans       Incr       Path
+  ----------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                        0.00       0.00       0.00
+  clock network delay (ideal)                                                             0.20       0.20
+  input external delay                                                                    0.12       0.33 r
+  letterReady (in)                                                             0.20       0.00 &     0.33 r
+  letterReady (net)                                           3     0.07 
+  encoding_inst/U4867/A1 (ND2D4BWP16P90)                                       0.23       0.09 *     0.42 r
+  encoding_inst/U4867/ZN (ND2D4BWP16P90)                                       0.13       0.10 *     0.52 f
+  encoding_inst/n3203 (net)                                  26     0.08 
+  encoding_inst/HFSINV_17537_573/I (INVD4BWP16P90)                             0.14       0.01 *     0.53 f
+  encoding_inst/HFSINV_17537_573/ZN (INVD4BWP16P90)                            0.09       0.07 *     0.60 r
+  encoding_inst/HFSNET_50 (net)                              35     0.10 
+  encoding_inst/HFSBUF_11296_570/I (CKBD1BWP20P90)                             0.10       0.01 *     0.61 r
+  encoding_inst/HFSBUF_11296_570/Z (CKBD1BWP20P90)                             0.16       0.10 *     0.71 r
+  encoding_inst/HFSNET_47 (net)                              15     0.05 
+  encoding_inst/U3023/C (OAI211D1BWP16P90)                                     0.16       0.01 *     0.72 r
+  encoding_inst/U3023/ZN (OAI211D1BWP16P90)                                    0.25       0.16 *     0.88 f
+  encoding_inst/n2920 (net)                                   1     0.03 
+  encoding_inst/clock_optgre_mt_inst_7222/I (CKBD1BWP20P90)                    0.26       0.03 *     0.91 f
+  encoding_inst/clock_optgre_mt_inst_7222/Z (CKBD1BWP20P90)                    0.07       0.06 *     0.97 f
+  encoding_inst/gre_net_636 (net)                             1     0.02 
+  encoding_inst/RBINV_281/I (CKND2BWP20P90)                                    0.09       0.03 *     1.00 f
+  encoding_inst/RBINV_281/ZN (CKND2BWP20P90)                                   0.06       0.05 *     1.05 r
+  encoding_inst/net_aps_281 (net)                             1     0.05 
+  encoding_inst/posCounter_regx19xx2x/D (SDFQD1BWP16P90)                       0.22       0.11 *     1.16 r
+  data arrival time                                                                                  1.16
+
+  clock CLK (rise edge)                                                        0.00       1.25       1.25
+  clock network delay (ideal)                                                             0.20       1.45
+  clock reconvergence pessimism                                                           0.00       1.45
+  clock uncertainty                                                                      -0.05       1.40
+  encoding_inst/posCounter_regx19xx2x/CP (SDFQD1BWP16P90)                                            1.40 r
+  library setup time                                                                     -0.05 *     1.35
+  data required time                                                                                 1.35
+  ----------------------------------------------------------------------------------------------------------
+  data required time                                                                                 1.35
+  data arrival time                                                                                 -1.16
+  ----------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                        0.19
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-input_pins
+	-nets
+	-max_paths 1
+	-group output
+	-transition_time
+	-capacitance
+	-sort_by slack
+Design : full_chip_encoding
+Version: P-2019.03-SP5
+Date   : Fri Dec  5 21:26:17 2025
+****************************************
+
+
+  Startpoint: encoding_inst/textVector_regx40x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: textVector[40]
+               (output port clocked by CLK)
+  Path Group: output
+  Path Type: max
+
+  Point                                                  Fanout    Cap      Trans       Incr       Path
+  --------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                      0.00       0.00       0.00
+  clock network delay (ideal)                                                           0.20       0.20
+  encoding_inst/textVector_regx40x/CP (SDFQD4BWP16P90LVT)                    0.00       0.00       0.20 r
+  encoding_inst/textVector_regx40x/Q (SDFQD4BWP16P90LVT)                     0.01       0.03 *     0.23 r
+  encoding_inst/textVector[40] (net)                        2     0.01 
+  clock_optropt_d_inst_7438/I (BUFFD8BWP16P90LVT)                            0.01       0.00 *     0.23 r
+  clock_optropt_d_inst_7438/Z (BUFFD8BWP16P90LVT)                            0.01       0.01 *     0.24 r
+  ropt_net_731 (net)                                        1     0.01 
+  clock_optropt_d_inst_7437/I (BUFFD4BWP16P90LVT)                            0.02       0.01 *     0.25 r
+  clock_optropt_d_inst_7437/Z (BUFFD4BWP16P90LVT)                            0.01       0.01 *     0.26 r
+  ropt_net_730 (net)                                        1     0.01 
+  placePI_9_1221/I (BUFFD4BWP16P90LVT)                                       0.02       0.01 *     0.27 r
+  placePI_9_1221/Z (BUFFD4BWP16P90LVT)                                       0.01       0.01 *     0.28 r
+  clock_optgre_d_INV_9_f_20 (net)                           1     0.01 
+  clock_optgre_d_INV_18_inst_7362/I (CKND8BWP16P90)                          0.01       0.00 *     0.28 r
+  clock_optgre_d_INV_18_inst_7362/ZN (CKND8BWP16P90)                         0.01       0.01 *     0.29 f
+  clock_optgre_d_INV_18_20 (net)                            1     0.01 
+  clock_optgre_d_INV_9_f_inst_7361/I (CKND16BWP16P90LVT)                     0.01       0.00 *     0.29 f
+  clock_optgre_d_INV_9_f_inst_7361/ZN (CKND16BWP16P90LVT)                    0.00     238.15 *   238.44 r
+  textVector[40] (net)                                      1  2500.00 
+  textVector[40] (out)                                                    1262.13     719.31 *   957.75 r
+  data arrival time                                                                              957.75
+
+  clock CLK (rise edge)                                                      0.00       1.25       1.25
+  clock network delay (ideal)                                                           0.20       1.45
+  clock reconvergence pessimism                                                         0.00       1.45
+  clock uncertainty                                                                    -0.05       1.40
+  output external delay                                                                -0.12       1.28
+  data required time                                                                               1.27
+  --------------------------------------------------------------------------------------------------------
+  data required time                                                                               1.27
+  data arrival time                                                                             -957.75
+  --------------------------------------------------------------------------------------------------------
+  slack (VIOLATED)                                                                              -956.48
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-input_pins
+	-nets
+	-max_paths 1
+	-group reg2reg
+	-transition_time
+	-capacitance
+	-sort_by slack
+Design : full_chip_encoding
+Version: P-2019.03-SP5
+Date   : Fri Dec  5 21:26:17 2025
+****************************************
+
+
+  Startpoint: encoding_inst/posCounter_regx5xx0x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Endpoint: encoding_inst/posCounter_regx5xx5x
+               (rising edge-triggered flip-flop clocked by CLK)
+  Path Group: reg2reg
+  Path Type: max
+
+  Point                                                      Fanout    Cap      Trans       Incr       Path
+  ------------------------------------------------------------------------------------------------------------
+  clock CLK (rise edge)                                                          0.00       0.00       0.00
+  clock network delay (ideal)                                                               0.20       0.20
+  encoding_inst/posCounter_regx5xx0x/CP (SDFQD1BWP16P90)                         0.00       0.00       0.20 r
+  encoding_inst/posCounter_regx5xx0x/Q (SDFQD1BWP16P90)                          0.12       0.08 *     0.28 r
+  encoding_inst/posCounter[30] (net)                            3     0.04 
+  encoding_inst/RBINV_211/I (INVD1BWP16P90)                                      0.12       0.00 *     0.28 r
+  encoding_inst/RBINV_211/ZN (INVD1BWP16P90)                                     0.12       0.09 *     0.37 f
+  encoding_inst/net_aps_211 (net)                               3     0.03 
+  encoding_inst/U3888/A1 (NR2D1BWP16P90)                                         0.15       0.05 *     0.42 f
+  encoding_inst/U3888/ZN (NR2D1BWP16P90)                                         0.20       0.12 *     0.54 r
+  encoding_inst/n2886 (net)                                     3     0.04 
+  encoding_inst/U3889/A2 (ND2D1BWP16P90)                                         0.25       0.07 *     0.61 r
+  encoding_inst/U3889/ZN (ND2D1BWP16P90)                                         0.20       0.14 *     0.75 f
+  encoding_inst/n2885 (net)                                     3     0.04 
+  encoding_inst/U3890/A2 (CKNR2D2BWP20P90)                                       0.23       0.06 *     0.81 f
+  encoding_inst/U3890/ZN (CKNR2D2BWP20P90)                                       0.18       0.11 *     0.92 r
+  encoding_inst/n2816 (net)                                     2     0.04 
+  encoding_inst/RBINV_364/I (INVD1BWP20P90)                                      0.22       0.06 *     0.98 r
+  encoding_inst/RBINV_364/ZN (INVD1BWP20P90)                                     0.14       0.11 *     1.09 f
+  encoding_inst/net_aps_364 (net)                               2     0.03 
+  encoding_inst/U3892/A2 (CKNR2D4BWP16P90)                                       0.18       0.06 *     1.15 f
+  encoding_inst/U3892/ZN (CKNR2D4BWP16P90)                                       0.03       0.01 *     1.16 r
+  encoding_inst/n2809 (net)                                     1     0.00 
+  encoding_inst/clock_optropt_mt_inst_7385/I (BUFFD4BWP20P90)                    0.03       0.00 *     1.16 r
+  encoding_inst/clock_optropt_mt_inst_7385/Z (BUFFD4BWP20P90)                    0.01       0.02 *     1.18 r
+  encoding_inst/ropt_net_678 (net)                              1     0.01 
+  encoding_inst/clock_optropt_mt_inst_7384/I (BUFFD4BWP16P90)                    0.02       0.01 *     1.19 r
+  encoding_inst/clock_optropt_mt_inst_7384/Z (BUFFD4BWP16P90)                    0.02       0.02 *     1.21 r
+  encoding_inst/ropt_net_677 (net)                              3     0.03 
+  encoding_inst/U3893/A2 (NR2D1BWP20P90)                                         0.05       0.02 *     1.23 r
+  encoding_inst/U3893/ZN (NR2D1BWP20P90)                                         0.02       0.02 *     1.25 f
+  encoding_inst/n2733 (net)                                     1     0.00 
+  encoding_inst/U3119/C (AOI211D1BWP16P90)                                       0.02       0.00 *     1.25 f
+  encoding_inst/U3119/ZN (AOI211D1BWP16P90)                                      0.03       0.02 *     1.27 r
+  encoding_inst/N555 (net)                                      1     0.00 
+  encoding_inst/clock_optropt_mt_inst_7390/I (BUFFD2BWP20P90)                    0.03       0.00 *     1.27 r
+  encoding_inst/clock_optropt_mt_inst_7390/Z (BUFFD2BWP20P90)                    0.04       0.03 *     1.30 r
+  encoding_inst/ropt_net_683 (net)                              1     0.03 
+  encoding_inst/posCounter_regx5xx5x/D (SDFQD2BWP16P90)                          0.11       0.06 *     1.36 r
+  data arrival time                                                                                    1.36
+
+  clock CLK (rise edge)                                                          0.00       1.25       1.25
+  clock network delay (ideal)                                                               0.20       1.45
+  clock reconvergence pessimism                                                             0.00       1.45
+  clock uncertainty                                                                        -0.05       1.40
+  encoding_inst/posCounter_regx5xx5x/CP (SDFQD2BWP16P90)                                               1.40 r
+  library setup time                                                                       -0.04 *     1.36
+  data required time                                                                                   1.36
+  ------------------------------------------------------------------------------------------------------------
+  data required time                                                                                   1.36
+  data arrival time                                                                                   -1.36
+  ------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                          0.00
+
+
+1

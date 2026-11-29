@@ -1,0 +1,126 @@
+(SAIFILE
+(SAIFVERSION "2.0")
+(DIRECTION "backward")
+(DESIGN "full_chip_encoding")
+(DATE "Fri Dec  5 00:55:52 2025")
+(VENDOR "Synopsys, Inc")
+(PROGRAM_NAME "ICC2 write_saif")
+(PROGRAM_VERSION "1.0")
+(DIVIDER / )
+(TIMESCALE 1 ns)
+(DURATION 1)
+(INSTANCE full_chip_encoding
+   (INSTANCE encoding_inst
+      (INSTANCE clk_gate_state_reg
+      )
+      (INSTANCE clk_gate_counter_reg
+      )
+      (INSTANCE clk_gate_posCounter_regx49x
+      )
+      (INSTANCE clk_gate_posCounter_regx48x
+      )
+      (INSTANCE clk_gate_posCounter_regx47x
+      )
+      (INSTANCE clk_gate_posCounter_regx46x
+      )
+      (INSTANCE clk_gate_posCounter_regx45x
+      )
+      (INSTANCE clk_gate_posCounter_regx44x
+      )
+      (INSTANCE clk_gate_posCounter_regx43x
+      )
+      (INSTANCE clk_gate_posCounter_regx42x
+      )
+      (INSTANCE clk_gate_posCounter_regx41x
+      )
+      (INSTANCE clk_gate_posCounter_regx40x
+      )
+      (INSTANCE clk_gate_posCounter_regx39x
+      )
+      (INSTANCE clk_gate_posCounter_regx38x
+      )
+      (INSTANCE clk_gate_posCounter_regx37x
+      )
+      (INSTANCE clk_gate_posCounter_regx36x
+      )
+      (INSTANCE clk_gate_posCounter_regx35x
+      )
+      (INSTANCE clk_gate_posCounter_regx34x
+      )
+      (INSTANCE clk_gate_posCounter_regx33x
+      )
+      (INSTANCE clk_gate_posCounter_regx32x
+      )
+      (INSTANCE clk_gate_posCounter_regx31x
+      )
+      (INSTANCE clk_gate_posCounter_regx30x
+      )
+      (INSTANCE clk_gate_posCounter_regx29x
+      )
+      (INSTANCE clk_gate_posCounter_regx28x
+      )
+      (INSTANCE clk_gate_posCounter_regx27x
+      )
+      (INSTANCE clk_gate_posCounter_regx26x
+      )
+      (INSTANCE clk_gate_posCounter_regx25x
+      )
+      (INSTANCE clk_gate_posCounter_regx24x
+      )
+      (INSTANCE clk_gate_posCounter_regx23x
+      )
+      (INSTANCE clk_gate_posCounter_regx22x
+      )
+      (INSTANCE clk_gate_posCounter_regx21x
+      )
+      (INSTANCE clk_gate_posCounter_regx20x
+      )
+      (INSTANCE clk_gate_posCounter_regx19x
+      )
+      (INSTANCE clk_gate_posCounter_regx18x
+      )
+      (INSTANCE clk_gate_posCounter_regx17x
+      )
+      (INSTANCE clk_gate_posCounter_regx16x
+      )
+      (INSTANCE clk_gate_posCounter_regx15x
+      )
+      (INSTANCE clk_gate_posCounter_regx14x
+      )
+      (INSTANCE clk_gate_posCounter_regx13x
+      )
+      (INSTANCE clk_gate_posCounter_regx12x
+      )
+      (INSTANCE clk_gate_posCounter_regx11x
+      )
+      (INSTANCE clk_gate_posCounter_regx10x
+      )
+      (INSTANCE clk_gate_posCounter_regx9x
+      )
+      (INSTANCE clk_gate_posCounter_regx8x
+      )
+      (INSTANCE clk_gate_posCounter_regx7x
+      )
+      (INSTANCE clk_gate_posCounter_regx6x
+      )
+      (INSTANCE clk_gate_posCounter_regx5x
+      )
+      (INSTANCE clk_gate_posCounter_regx4x
+      )
+      (INSTANCE clk_gate_posCounter_regx3x
+      )
+      (INSTANCE clk_gate_posCounter_regx2x
+      )
+      (INSTANCE clk_gate_posCounter_regx1x
+      )
+      (INSTANCE clk_gate_posCounter_regx0x
+      )
+      (INSTANCE clk_gate_letter_1_reg
+      )
+      (INSTANCE clk_gate_textVector_reg
+      )
+      (INSTANCE clk_gate_letterVector_reg
+      )
+   )
+)
+)

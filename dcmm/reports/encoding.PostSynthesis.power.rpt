@@ -1,0 +1,174 @@
+Information: Propagating switching activity (high effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort high
+        -verbose
+Design : full_chip_encoding
+Version: U-2022.12-SP5
+Date   : Thu Dec  4 21:38:16 2025
+****************************************
+
+
+Library(s) Used:
+
+    N16ADFP_StdCelltt0p8v25c_ccs (File: /soft/ece_soft_2/TSMCHOME/Executable_Package/Collaterals/IP/stdcell/N16ADFP_StdCell/CCS/N16ADFP_StdCelltt0p8v25c_ccs.db)
+
+
+Operating Conditions: tt0p8v25c   Library: N16ADFP_StdCelltt0p8v25c_ccs
+Wire Load Model Mode: segmented
+
+Design        Wire Load Model            Library
+------------------------------------------------
+full_chip_encoding     ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+encoding               ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_0
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_54
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_53
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_52
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_51
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_50
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_49
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_48
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_47
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_46
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_45
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_44
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_43
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_42
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_41
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_40
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_39
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_38
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_37
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_36
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_35
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_34
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_33
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_32
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_31
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_30
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_29
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_28
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_27
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_26
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_25
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_24
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_23
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_22
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_21
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_20
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_19
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_18
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_17
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_16
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_15
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_14
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_13
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_12
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_11
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_10
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_9
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_8
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_7
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_6
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_5
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_4
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_3
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_2
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+SNPS_CLOCK_GATE_HIGH_encoding_1
+                       ZeroWireload      N16ADFP_StdCelltt0p8v25c_ccs
+
+
+Global Operating Voltage = 0.8  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =   1.2526 mW   (83%)
+  Net Switching Power  = 250.2356 uW   (17%)
+                         ---------
+Total Dynamic Power    =   1.5028 mW  (100%)
+
+Cell Leakage Power     =   2.7525 uW
+
+                 Internal         Switching           Leakage            Total                         Cell
+Power Group      Power            Power               Power              Power   (   %    )  Attrs  Count
+---------------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)            0
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)            0
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)            0
+clock_network      1.0660            0.1358           41.2881            1.2018  (  79.83%)            55
+                                                                                             i
+register           0.1229        3.2643e-02        2.1574e+03            0.1577  (  10.47%)            586
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)            0
+combinational  6.3726e-02        8.1782e-02          553.8013            0.1461  (   9.70%)            1884
+---------------------------------------------------------------------------------------------------------
+Total              1.2526 mW         0.2502 mW     2.7525e+03 nW         1.5056 mW
+1
+zhan9673
